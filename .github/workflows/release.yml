@@ -136,5 +136,5 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           repository: ${{ github.repository }}
           delete_workflow_pattern: "Release & Cloud Build"           
-          retain_days: 30
-          keep_minimum_runs: 6
+          retain_days: 3
+          keep_minimum_runs: 3
